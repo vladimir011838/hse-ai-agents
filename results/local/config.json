@@ -1,0 +1,14 @@
+{
+  "model": "1-NN + правила",
+  "backend": "local",
+  "variants": [
+    "single",
+    "basic",
+    "agent"
+  ],
+  "runs": 3,
+  "cases": 65,
+  "split": "all",
+  "workers": 1,
+  "python": "3.12.16"
+}

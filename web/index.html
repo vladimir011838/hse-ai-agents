@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика · Помощник по курсам</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#115749"/><path d="M8 11L17 14.5V27L8 23.5ZM28 8L19 11.5V27L28 23.5Z" fill="#d2f686"/></svg>Практика</div>
+  <div class="status" id="mode">Подключение…</div>
+</header>
+<main>
+  <aside>
+    <h2>Учебный магазин</h2>
+    <p id="account"></p>
+    <button id="restart">Начать заново</button>
+    <h2>Примеры запросов</h2>
+    <div id="examples"></div>
+    <p class="note">Здесь можно проверить заказ или оформить учебный возврат. Деньги не переводятся.</p>
+  </aside>
+  <section class="chat">
+    <div class="heading"><h1>Поддержка курсов</h1><button id="toggle" aria-expanded="false">Шаги агента</button></div>
+    <div id="thread" role="log" aria-live="polite"></div>
+    <form><textarea id="question" maxlength="1600" rows="2" placeholder="Напишите вопрос о курсе или заказе…" aria-label="Ваш вопрос" required></textarea><button type="submit" id="send" aria-label="Отправить"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M5 12l7-7 7 7M12 5v15"/></svg></button></form>
+    <div class="hint">Enter отправляет сообщение · Shift + Enter добавляет строку</div>
+  </section>
+  <section id="trace" hidden><div class="heading"><h2>Последний запрос</h2><button id="close" aria-label="Закрыть">×</button></div><div id="steps"></div></section>
+</main>
+</body></html>

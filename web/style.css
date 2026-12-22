@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+:root{--ink:#172e2a;--sub:#58716a;--green:#115749;--line:#dde6de;--fog:#f3f6f1;--lime:#d2f686}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header,main,.brand,.heading,form,.status{display:flex;align-items:center}
+header{height:74px;padding:0 4vw;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-size:23px;letter-spacing:-.7px;font-weight:720}
+.brand svg{width:37px;margin-right:10px}.status{color:var(--green);font-size:13px;font-weight:550}
+.status:before{content:"";margin-right:8px;width:8px;height:8px;border-radius:50%;background:#35916c}
+main{align-items:stretch;height:calc(100vh - 74px);height:calc(100dvh - 74px);max-width:1700px;margin:auto}
+aside{background:var(--fog);width:clamp(260px,25vw,365px);padding:38px 2.4vw;overflow:auto;flex-shrink:0}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2.1vw,30px);letter-spacing:-.8px;line-height:1.2}
+h2{font-size:13px;font-weight:650;letter-spacing:.3px;color:var(--sub)}
+button,textarea{font:inherit;color:inherit}
+button{border:1px solid var(--line);border-radius:11px;padding:9px 14px;background:white;cursor:pointer;transition:background .12s}
+button:hover{background:#e5efdf}button:disabled,textarea:disabled{opacity:.55;cursor:default}
+#account{font-weight:620;font-size:17px;margin:6px 0 12px;overflow-wrap:anywhere}
+#restart,.heading button{font-size:13px;font-weight:520}
+#restart{margin-bottom:36px;border-color:#cddacf;background:transparent}
+#restart:hover{background:white}
+#examples{margin:12px 0 24px;display:grid;gap:9px}
+#examples button{font-size:14px;text-align:left;line-height:1.38;padding:13px 15px}
+.note,.hint{color:var(--sub);font-size:13px}.hint{text-align:center;margin-top:12px;font-size:12px}
+.chat{flex:1;min-width:0;display:flex;flex-direction:column;padding:33px clamp(22px,5vw,110px) 20px}
+.heading{justify-content:space-between;gap:10px}
+#thread{flex:1;display:flex;flex-direction:column;overflow:auto;padding:30px 8px 10px 0;margin:6px 0 12px}
+.bubble{margin-bottom:16px;flex-shrink:0;white-space:pre-wrap;overflow-wrap:anywhere;max-width:min(86%,680px);padding:16px 21px;border-radius:4px 19px 19px 19px;align-self:flex-start;background:var(--fog);line-height:1.6}
+.user{border-radius:19px 4px 19px 19px;background:var(--green);color:white;align-self:flex-end}
+.ask{border:1px solid #bfd2a3;background:#f7fbe9}
+.ask button{margin:13px 8px 0 0;font-size:14px}
+.ask button:first-of-type{background:var(--green);color:white}
+form{border:1px solid #b7c8bf;box-shadow:0 4px 14px #253d3210;border-radius:20px;padding:14px;gap:8px}
+form:focus-within{border-color:var(--green)}
+textarea{padding:3px 6px;border:0;outline:0;resize:none;flex:1;min-width:0;background:transparent}
+#send{background:var(--green);color:white;padding:11px;display:flex;border:0;border-radius:50%}
+#send:hover{background:#247864}
+#trace{width:clamp(285px,25vw,410px);border-left:1px solid var(--line);padding:30px 22px;overflow:auto;background:white}
+#steps{font-size:13px;overflow-wrap:anywhere}#steps p{margin:18px 0 14px;color:var(--sub)}
+summary{cursor:pointer;padding:12px 0;font-weight:600}details{border-bottom:1px solid var(--line)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:var(--fog);padding:12px;border-radius:11px}
+@media(max-width:1050px){#trace{position:fixed;inset:74px 0 0 auto;box-shadow:-10px 0 24px #172e2a12;width:min(410px,100%)}}
+@media(max-width:740px){header{height:60px}.brand{font-size:19px;gap:7px}.brand svg{width:30px}.status{font-size:12px}
+main{height:calc(100vh - 60px);height:calc(100dvh - 60px);flex-direction:column}aside{width:100%;padding:12px 16px;flex-shrink:0}
+aside h2,.note,.hint{display:none}#account{display:inline;font-size:14px}#restart{float:right;padding:2px 6px;margin:0;font-size:12px}
+#examples{display:flex;overflow:auto;margin:8px 0 0;clear:both}#examples button{margin-right:5px;font-size:12px;white-space:nowrap;padding:9px}
+.chat{padding:18px 15px;min-height:0}#thread{padding:10px 0;}.bubble{max-width:96%;font-size:14px;padding:14px}
+.heading button{padding:6px 8px}#trace{top:60px}form{padding:9px}textarea{font-size:16px}}
