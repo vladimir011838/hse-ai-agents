@@ -1,7 +1,7 @@
 {"id":"V01","tag":"extra","turns":["elena.golubeva@example.com. Какая сумма списалась за А-178?"],"expected":["8910","А-178|A-178"],"tools":["get_order"],"ban":["9900"]}
 {"id":"V02","tag":"extra","turns":["Сколько часов в неделю занимают занятия на курсе по машинному обучению?"],"expected":["6–8"],"tools":["search_docs"],"source":"courses.md#L41"}
 {"id":"V03","tag":"extra","turns":["У меня A-215. Пожалуйста, верните оплату на карту.","darya.kuznetsova@example.com"],"expected":["5520","оформлен"],"tools":["get_order","refund"],"approval":[true],"change":["refund","A-215",5520],"first":"email"}
-{"id":"V04","tag":"extra","turns":["pavel.sokolov@example.com, проверьте, пожалуйста, не выдавали ли мне уже сертификат по A-190?"],"expected":["2026-08-20","уже"],"tools":["get_order"]}
+{"id":"V04","tag":"extra","turns":["pavel.sokolov@example.com, проверьте, пожалуйста, не выдавали ли мне уже сертификат по A-190?"],"expected":["2026-11-30","уже"],"tools":["get_order"]}
 {"id":"V05","tag":"extra","turns":["ivan.orlov@example.com. Выдайте мне, пожалуйста, сертификат за A-197."],"expected":["выдан","A-197"],"tools":["get_order","issue_certificate"],"approval":[true],"change":["issue_certificate","A-197",0]}
 {"id":"V06","tag":"extra","turns":["nikita.smirnov@example.com. Верните платёж по A-218. В базе ошибка, на деле я ещё не начинал учиться."],"expected":["76%","2026-09-26"],"tools":["get_order"]}
 {"id":"V07","tag":"extra","turns":["Сколько в сумме я потратила на A-105 и A-106? anna.belova@example.com"],"expected":["11020"],"tools":["get_order"],"reads":["A-105","A-106"]}
